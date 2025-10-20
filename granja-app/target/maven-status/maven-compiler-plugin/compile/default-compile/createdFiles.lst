@@ -1,0 +1,5 @@
+com\granja\dao\AnimalDAO.class
+com\granja\MainApp.class
+com\granja\ui\GranjaController.class
+com\granja\database\Database.class
+com\granja\model\Animal.class

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.granja.ui.GranjaController" spacing="10" alignment="TOP_CENTER">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <Label text="Gestión de Animales" style="-fx-font-size:18px;"/>
+
+    <TableView fx:id="table" prefHeight="300" prefWidth="650">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="200"/>
+            <TableColumn fx:id="colEspecie" text="Especie" prefWidth="200"/>
+            <TableColumn fx:id="colEdad" text="Edad" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="txtNombre" promptText="Nombre" prefWidth="200"/>
+        <TextField fx:id="txtEspecie" promptText="Especie" prefWidth="200"/>
+        <TextField fx:id="txtEdad" promptText="Edad" prefWidth="80"/>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Agregar" onAction="#onAgregar"/>
+        <Button text="Actualizar" onAction="#onActualizar"/>
+        <Button text="Eliminar" onAction="#onEliminar"/>
+        <Button text="Refrescar" onAction="#onRefrescar"/>
+    </HBox>
+
+    <Label fx:id="lblStatus" text="" />
+</VBox>
